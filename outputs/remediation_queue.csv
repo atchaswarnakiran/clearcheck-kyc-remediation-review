@@ -1,0 +1,256 @@
+customer_id,entity_type,risk_level,onboarding_date,pep_flag,id_expiry_date,address_verified,source_of_funds_status,last_review_date,country_risk,beneficial_owner_complete,issues,issue_count,remediation_priority
+KYC-00085,Company,Low,2022-10-20,1,2028-07-26,0,Missing,2023-05-07,High,0,address_unverified|source_of_funds|review_overdue|beneficial_owner,4,High
+KYC-00050,Company,High,2021-05-30,0,2025-11-19,1,Missing,2024-12-08,Standard,1,expired_id|source_of_funds|review_overdue,3,High
+KYC-00054,Company,High,2022-05-12,0,2028-05-28,0,Missing,2023-06-20,Standard,1,address_unverified|source_of_funds|review_overdue,3,High
+KYC-00095,Individual,High,2026-02-23,0,2026-04-03,0,Complete,2024-10-12,Standard,1,expired_id|address_unverified|review_overdue,3,High
+KYC-00121,Sole trader,Low,2023-08-27,0,2026-01-20,0,Not required,2023-03-21,Elevated,1,expired_id|address_unverified|review_overdue,3,High
+KYC-00134,Company,High,2023-07-28,0,2026-02-16,1,Missing,2024-07-12,High,1,expired_id|source_of_funds|review_overdue,3,High
+KYC-00145,Individual,High,2023-12-28,0,2027-08-16,0,Missing,2023-11-08,Standard,1,address_unverified|source_of_funds|review_overdue,3,High
+KYC-00224,Company,Medium,2022-12-02,0,2026-02-21,0,Not required,2023-08-31,Standard,1,expired_id|address_unverified|review_overdue,3,High
+KYC-00334,Individual,High,2021-11-29,0,2025-12-10,1,Missing,2024-12-28,Elevated,1,expired_id|source_of_funds|review_overdue,3,High
+KYC-00357,Sole trader,High,2026-05-09,0,2026-03-13,0,Complete,2023-05-26,Standard,1,expired_id|address_unverified|review_overdue,3,High
+KYC-00019,Sole trader,High,2021-10-06,0,2026-11-19,1,Missing,2025-03-05,High,1,source_of_funds|review_overdue,2,High
+KYC-00021,Company,High,2024-01-26,0,2026-08-12,1,Missing,2024-04-30,Elevated,1,source_of_funds|review_overdue,2,High
+KYC-00046,Sole trader,High,2023-06-25,0,2027-08-07,0,Complete,2024-05-02,Elevated,1,address_unverified|review_overdue,2,High
+KYC-00077,Company,High,2021-06-05,0,2026-01-10,1,Complete,2023-10-24,High,1,expired_id|review_overdue,2,High
+KYC-00135,Individual,High,2022-05-26,0,2027-07-07,0,Complete,2023-04-13,High,1,address_unverified|review_overdue,2,High
+KYC-00177,Sole trader,High,2025-08-20,0,2027-09-27,0,Complete,2024-07-09,Standard,1,address_unverified|review_overdue,2,High
+KYC-00208,Company,High,2021-09-26,0,2027-10-20,1,Missing,2025-06-15,Standard,1,source_of_funds|review_overdue,2,High
+KYC-00211,Individual,High,2022-02-09,0,2028-06-05,1,Missing,2024-03-01,Elevated,1,source_of_funds|review_overdue,2,High
+KYC-00214,Company,High,2025-05-12,0,2026-10-25,0,Complete,2024-03-12,Standard,1,address_unverified|review_overdue,2,High
+KYC-00261,Individual,High,2023-03-29,0,2026-05-25,1,Complete,2024-04-22,Standard,1,expired_id|review_overdue,2,High
+KYC-00266,Sole trader,High,2024-07-16,0,2028-06-29,1,Missing,2023-12-21,Elevated,1,source_of_funds|review_overdue,2,High
+KYC-00289,Individual,High,2023-04-21,0,2027-02-17,1,Missing,2024-05-16,Standard,1,source_of_funds|review_overdue,2,High
+KYC-00312,Company,High,2024-12-26,0,2026-03-09,1,Complete,2024-05-08,High,1,expired_id|review_overdue,2,High
+KYC-00320,Individual,High,2025-07-05,0,2027-02-28,0,Complete,2024-07-13,High,1,address_unverified|review_overdue,2,High
+KYC-00338,Individual,High,2021-06-04,0,2027-07-11,0,Complete,2023-12-12,High,1,address_unverified|review_overdue,2,High
+KYC-00346,Individual,High,2022-01-07,0,2026-05-07,1,Missing,2025-06-30,Standard,1,expired_id|source_of_funds,2,High
+KYC-00381,Sole trader,High,2021-11-11,0,2028-07-23,0,Complete,2024-09-21,High,1,address_unverified|review_overdue,2,High
+KYC-00389,Individual,High,2023-05-11,0,2026-02-23,1,Complete,2023-04-05,Elevated,1,expired_id|review_overdue,2,High
+KYC-00409,Individual,High,2021-07-10,0,2026-06-15,1,Complete,2024-01-10,Standard,1,expired_id|review_overdue,2,High
+KYC-00470,Sole trader,High,2025-12-18,0,2026-03-09,1,Complete,2024-01-17,Standard,1,expired_id|review_overdue,2,High
+KYC-00010,Sole trader,High,2026-05-14,0,2027-05-02,1,Complete,2023-07-27,Standard,1,review_overdue,1,High
+KYC-00013,Company,High,2021-09-23,0,2027-01-26,0,Complete,2026-06-03,Standard,1,address_unverified,1,High
+KYC-00029,Company,High,2024-07-15,0,2028-05-31,1,Complete,2025-04-07,Elevated,1,review_overdue,1,High
+KYC-00030,Company,High,2026-05-13,0,2027-02-03,1,Complete,2023-06-04,High,1,review_overdue,1,High
+KYC-00040,Company,High,2025-11-14,0,2027-08-17,1,Complete,2023-11-23,Elevated,1,review_overdue,1,High
+KYC-00048,Individual,High,2022-02-01,0,2027-01-19,1,Complete,2024-06-27,Elevated,1,review_overdue,1,High
+KYC-00057,Individual,High,2024-08-27,0,2026-01-30,1,Complete,2025-08-31,Elevated,1,expired_id,1,High
+KYC-00061,Company,High,2024-05-31,0,2027-08-23,1,Complete,2023-10-16,Standard,1,review_overdue,1,High
+KYC-00071,Company,High,2025-08-24,0,2026-02-02,1,Complete,2025-08-03,High,1,expired_id,1,High
+KYC-00082,Individual,High,2021-09-18,0,2027-10-31,1,Complete,2024-11-26,High,1,review_overdue,1,High
+KYC-00102,Individual,High,2025-02-28,0,2028-08-15,1,Complete,2025-04-12,Elevated,1,review_overdue,1,High
+KYC-00109,Individual,High,2024-03-18,0,2027-07-24,1,Complete,2025-02-04,Elevated,1,review_overdue,1,High
+KYC-00118,Individual,High,2024-08-19,0,2027-07-17,1,Complete,2023-09-05,Standard,1,review_overdue,1,High
+KYC-00123,Sole trader,High,2022-03-12,0,2027-03-07,1,Complete,2024-09-06,Standard,1,review_overdue,1,High
+KYC-00156,Sole trader,High,2024-01-17,0,2026-09-24,1,Complete,2023-04-08,High,1,review_overdue,1,High
+KYC-00160,Individual,High,2026-05-07,0,2028-06-06,1,Complete,2023-05-05,Standard,1,review_overdue,1,High
+KYC-00171,Sole trader,High,2025-02-18,0,2026-06-17,1,Complete,2025-10-09,Standard,1,expired_id,1,High
+KYC-00174,Individual,High,2026-04-27,0,2028-02-07,1,Complete,2024-04-05,Standard,1,review_overdue,1,High
+KYC-00193,Individual,High,2024-08-28,0,2027-02-25,1,Complete,2023-12-15,Standard,1,review_overdue,1,High
+KYC-00196,Individual,High,2025-07-31,0,2027-01-20,1,Complete,2025-06-25,Standard,1,review_overdue,1,High
+KYC-00202,Company,High,2026-01-15,0,2028-06-18,1,Complete,2023-10-09,Standard,1,review_overdue,1,High
+KYC-00205,Company,High,2023-12-10,0,2026-11-24,1,Missing,2026-03-24,High,1,source_of_funds,1,High
+KYC-00243,Sole trader,High,2024-03-20,0,2026-09-08,1,Complete,2024-06-01,Standard,1,review_overdue,1,High
+KYC-00253,Company,High,2021-07-10,0,2026-06-24,1,Complete,2025-07-03,Standard,1,expired_id,1,High
+KYC-00263,Company,High,2021-09-13,0,2026-09-16,1,Complete,2024-08-30,Standard,1,review_overdue,1,High
+KYC-00294,Individual,High,2023-01-04,0,2027-05-29,1,Complete,2023-10-05,High,1,review_overdue,1,High
+KYC-00310,Individual,High,2022-10-25,0,2026-07-17,1,Complete,2024-09-01,High,1,review_overdue,1,High
+KYC-00319,Company,High,2025-02-28,0,2028-07-03,1,Complete,2024-03-18,Standard,1,review_overdue,1,High
+KYC-00328,Individual,High,2022-06-15,0,2026-10-22,1,Complete,2025-04-03,Standard,1,review_overdue,1,High
+KYC-00347,Individual,High,2021-10-31,0,2027-11-21,1,Complete,2025-02-03,Standard,1,review_overdue,1,High
+KYC-00358,Individual,High,2022-10-04,0,2026-09-08,1,Complete,2024-07-12,Standard,1,review_overdue,1,High
+KYC-00363,Individual,High,2026-04-04,0,2027-02-24,1,Complete,2024-02-14,Standard,1,review_overdue,1,High
+KYC-00374,Sole trader,High,2022-11-06,0,2027-01-16,1,Missing,2026-05-05,High,1,source_of_funds,1,High
+KYC-00384,Sole trader,High,2023-07-04,0,2027-08-11,1,Complete,2024-08-06,Standard,1,review_overdue,1,High
+KYC-00402,Company,High,2023-05-04,0,2026-12-30,1,Complete,2023-06-15,Standard,1,review_overdue,1,High
+KYC-00418,Sole trader,High,2023-11-09,0,2027-09-17,1,Complete,2024-07-25,Elevated,1,review_overdue,1,High
+KYC-00456,Sole trader,High,2024-11-19,0,2027-09-14,1,Complete,2024-07-29,Elevated,1,review_overdue,1,High
+KYC-00464,Company,High,2021-12-23,0,2026-05-16,1,Complete,2026-02-26,Standard,1,expired_id,1,High
+KYC-00488,Individual,High,2022-05-10,0,2027-04-21,1,Complete,2023-11-10,Standard,1,review_overdue,1,High
+KYC-00494,Company,High,2023-12-14,0,2028-04-26,1,Complete,2024-06-01,Elevated,1,review_overdue,1,High
+KYC-00495,Company,High,2024-10-09,0,2028-01-14,1,Complete,2025-01-20,Standard,1,review_overdue,1,High
+KYC-00007,Company,Low,2022-10-28,0,2026-06-26,1,Not required,2023-03-25,Standard,1,expired_id|review_overdue,2,Medium
+KYC-00015,Company,Medium,2022-03-01,1,2028-08-09,1,Missing,2023-12-05,Elevated,1,source_of_funds|review_overdue,2,Medium
+KYC-00045,Individual,Medium,2024-06-23,0,2025-11-11,1,Not required,2024-06-02,Standard,1,expired_id|review_overdue,2,Medium
+KYC-00053,Company,Low,2025-04-20,1,2026-05-13,1,Complete,2025-01-22,High,0,expired_id|beneficial_owner,2,Medium
+KYC-00055,Individual,Low,2021-06-18,0,2025-11-25,0,Not required,2024-07-18,Standard,1,expired_id|address_unverified,2,Medium
+KYC-00074,Individual,Medium,2023-12-04,1,2027-11-10,1,Missing,2023-08-25,High,1,source_of_funds|review_overdue,2,Medium
+KYC-00096,Individual,Low,2022-02-05,0,2026-02-15,1,Not required,2023-03-25,Standard,1,expired_id|review_overdue,2,Medium
+KYC-00097,Sole trader,Low,2025-09-12,0,2025-12-04,1,Not required,2023-04-07,Elevated,1,expired_id|review_overdue,2,Medium
+KYC-00152,Individual,Low,2023-12-06,0,2026-06-07,1,Not required,2023-05-02,Standard,1,expired_id|review_overdue,2,Medium
+KYC-00157,Company,Medium,2023-10-17,0,2027-11-22,1,Not required,2023-08-31,High,0,review_overdue|beneficial_owner,2,Medium
+KYC-00162,Individual,Low,2024-07-19,0,2026-03-27,1,Not required,2023-05-09,Standard,1,expired_id|review_overdue,2,Medium
+KYC-00191,Company,Low,2023-01-29,0,2025-11-20,0,Not required,2025-07-13,Standard,1,expired_id|address_unverified,2,Medium
+KYC-00212,Sole trader,Medium,2024-07-08,0,2026-05-26,1,Not required,2023-04-09,Standard,1,expired_id|review_overdue,2,Medium
+KYC-00233,Company,Medium,2023-03-03,0,2025-11-09,1,Not required,2024-03-14,Standard,1,expired_id|review_overdue,2,Medium
+KYC-00260,Company,Low,2021-07-05,0,2028-06-03,1,Not required,2023-04-07,Standard,0,review_overdue|beneficial_owner,2,Medium
+KYC-00264,Individual,Low,2023-10-25,0,2026-04-21,0,Not required,2023-11-14,Standard,1,expired_id|address_unverified,2,Medium
+KYC-00281,Company,Medium,2023-04-29,0,2028-07-13,1,Not required,2024-01-31,Standard,0,review_overdue|beneficial_owner,2,Medium
+KYC-00284,Individual,Medium,2024-11-27,0,2025-12-02,1,Not required,2024-06-19,Standard,1,expired_id|review_overdue,2,Medium
+KYC-00300,Sole trader,Medium,2022-07-15,0,2026-01-10,1,Not required,2023-07-23,High,1,expired_id|review_overdue,2,Medium
+KYC-00303,Individual,Medium,2023-03-25,0,2026-05-30,1,Not required,2024-03-23,Standard,1,expired_id|review_overdue,2,Medium
+KYC-00305,Individual,Low,2023-06-04,0,2026-06-29,1,Not required,2023-04-23,Standard,1,expired_id|review_overdue,2,Medium
+KYC-00348,Individual,Medium,2025-06-02,0,2026-05-04,1,Not required,2024-03-26,Standard,1,expired_id|review_overdue,2,Medium
+KYC-00375,Company,Medium,2025-11-30,1,2027-10-01,1,Missing,2024-01-07,High,1,source_of_funds|review_overdue,2,Medium
+KYC-00376,Individual,Medium,2025-08-11,0,2025-12-31,1,Not required,2023-06-20,Standard,1,expired_id|review_overdue,2,Medium
+KYC-00383,Sole trader,Medium,2025-10-05,0,2027-10-30,0,Not required,2024-01-14,Standard,1,address_unverified|review_overdue,2,Medium
+KYC-00417,Individual,Medium,2024-12-08,0,2026-05-19,1,Not required,2024-02-27,High,1,expired_id|review_overdue,2,Medium
+KYC-00424,Individual,Medium,2025-03-22,0,2026-04-29,1,Not required,2023-04-24,Standard,1,expired_id|review_overdue,2,Medium
+KYC-00439,Sole trader,Low,2024-06-04,0,2026-02-01,1,Not required,2023-05-29,Standard,1,expired_id|review_overdue,2,Medium
+KYC-00447,Sole trader,Low,2022-01-21,0,2025-12-29,0,Not required,2025-01-03,Standard,1,expired_id|address_unverified,2,Medium
+KYC-00454,Sole trader,Medium,2023-06-28,0,2025-12-03,1,Not required,2023-04-04,Elevated,1,expired_id|review_overdue,2,Medium
+KYC-00457,Individual,Low,2023-05-05,0,2026-04-02,1,Not required,2023-05-13,Standard,1,expired_id|review_overdue,2,Medium
+KYC-00461,Company,Low,2024-02-29,0,2026-02-06,1,Not required,2025-07-26,Elevated,0,expired_id|beneficial_owner,2,Medium
+KYC-00469,Company,Medium,2024-01-20,1,2028-05-20,1,Complete,2023-04-22,High,0,review_overdue|beneficial_owner,2,Medium
+KYC-00002,Sole trader,Medium,2025-12-08,0,2027-07-03,1,Not required,2024-06-26,Standard,1,review_overdue,1,Low
+KYC-00003,Company,Low,2025-05-30,0,2026-02-04,1,Not required,2025-05-04,Standard,1,expired_id,1,Low
+KYC-00005,Individual,Medium,2024-12-17,0,2028-08-16,0,Not required,2025-04-27,Standard,1,address_unverified,1,Low
+KYC-00006,Sole trader,Low,2023-09-01,0,2026-02-28,1,Not required,2024-12-13,Elevated,1,expired_id,1,Low
+KYC-00008,Individual,Medium,2022-06-15,0,2025-11-19,1,Not required,2025-04-23,Standard,1,expired_id,1,Low
+KYC-00011,Company,Low,2025-06-02,0,2027-10-02,1,Not required,2025-03-01,Standard,0,beneficial_owner,1,Low
+KYC-00017,Company,Low,2025-04-26,0,2026-03-10,1,Not required,2026-04-15,Standard,1,expired_id,1,Low
+KYC-00022,Individual,Medium,2025-09-24,0,2026-11-08,1,Not required,2023-04-16,Standard,1,review_overdue,1,Low
+KYC-00024,Individual,Low,2021-10-18,0,2026-04-16,1,Not required,2026-04-29,Standard,1,expired_id,1,Low
+KYC-00031,Individual,Low,2021-12-29,0,2026-05-10,1,Not required,2026-01-03,Standard,1,expired_id,1,Low
+KYC-00032,Sole trader,Low,2024-06-29,0,2027-06-10,1,Not required,2023-03-28,High,1,review_overdue,1,Low
+KYC-00034,Sole trader,Medium,2021-11-14,0,2026-04-10,1,Not required,2024-08-13,Standard,1,expired_id,1,Low
+KYC-00035,Individual,Low,2022-02-11,0,2026-04-24,1,Not required,2025-12-02,Elevated,1,expired_id,1,Low
+KYC-00038,Company,Medium,2024-08-25,0,2026-12-10,1,Not required,2024-03-27,Standard,1,review_overdue,1,Low
+KYC-00039,Company,Low,2023-09-05,0,2026-06-13,1,Not required,2026-05-09,Elevated,1,expired_id,1,Low
+KYC-00041,Company,Low,2023-05-04,0,2025-11-06,1,Not required,2025-11-16,Standard,1,expired_id,1,Low
+KYC-00043,Company,Low,2024-06-06,0,2025-12-11,1,Not required,2025-09-07,High,1,expired_id,1,Low
+KYC-00047,Individual,Medium,2021-09-30,0,2027-10-22,1,Not required,2024-02-13,Standard,1,review_overdue,1,Low
+KYC-00049,Individual,Low,2026-05-22,0,2026-01-02,1,Not required,2025-08-17,High,1,expired_id,1,Low
+KYC-00052,Company,Medium,2022-06-18,0,2025-11-13,1,Not required,2025-06-15,Standard,1,expired_id,1,Low
+KYC-00058,Individual,Low,2022-05-31,1,2026-07-08,1,Missing,2024-05-10,Elevated,1,source_of_funds,1,Low
+KYC-00062,Company,Medium,2024-02-19,0,2026-03-13,1,Not required,2025-02-22,Elevated,1,expired_id,1,Low
+KYC-00063,Individual,Low,2022-04-07,0,2026-05-06,1,Not required,2023-08-05,Standard,1,expired_id,1,Low
+KYC-00065,Individual,Medium,2024-02-25,0,2027-04-24,1,Not required,2023-12-18,Standard,1,review_overdue,1,Low
+KYC-00066,Sole trader,Low,2021-07-27,0,2025-12-31,1,Not required,2023-08-22,Elevated,1,expired_id,1,Low
+KYC-00067,Company,Medium,2022-05-03,0,2028-01-17,1,Not required,2025-03-24,High,0,beneficial_owner,1,Low
+KYC-00068,Company,Medium,2024-07-28,0,2026-06-24,1,Not required,2024-10-21,Standard,1,expired_id,1,Low
+KYC-00069,Individual,Low,2024-10-18,0,2026-06-09,1,Not required,2024-08-18,Elevated,1,expired_id,1,Low
+KYC-00079,Individual,Medium,2023-12-18,0,2028-03-16,1,Not required,2024-03-20,Elevated,1,review_overdue,1,Low
+KYC-00081,Individual,Low,2024-11-18,0,2026-05-30,1,Not required,2023-10-20,High,1,expired_id,1,Low
+KYC-00083,Individual,Low,2023-10-09,0,2025-11-27,1,Not required,2025-08-31,Standard,1,expired_id,1,Low
+KYC-00091,Individual,Low,2025-01-13,0,2028-07-31,0,Not required,2025-02-16,Standard,1,address_unverified,1,Low
+KYC-00094,Individual,Medium,2024-10-10,0,2027-01-14,1,Not required,2024-03-27,Standard,1,review_overdue,1,Low
+KYC-00100,Company,Low,2023-11-01,0,2026-02-20,1,Not required,2025-11-10,Standard,1,expired_id,1,Low
+KYC-00101,Individual,Low,2024-02-25,0,2026-06-07,1,Not required,2023-09-17,Standard,1,expired_id,1,Low
+KYC-00105,Company,Low,2023-11-05,0,2027-02-01,0,Not required,2026-04-09,Elevated,1,address_unverified,1,Low
+KYC-00106,Company,Medium,2024-05-09,0,2028-04-25,1,Not required,2023-06-20,High,1,review_overdue,1,Low
+KYC-00108,Company,Medium,2021-12-26,0,2027-03-14,1,Not required,2025-06-06,Standard,0,beneficial_owner,1,Low
+KYC-00112,Sole trader,Low,2025-05-23,0,2026-08-27,0,Not required,2025-10-04,High,1,address_unverified,1,Low
+KYC-00113,Individual,Medium,2021-05-28,0,2026-07-28,1,Not required,2023-07-15,Standard,1,review_overdue,1,Low
+KYC-00114,Individual,Medium,2023-06-17,0,2026-06-03,1,Not required,2024-09-21,High,1,expired_id,1,Low
+KYC-00116,Individual,Medium,2024-10-26,0,2026-08-18,1,Not required,2023-09-04,Elevated,1,review_overdue,1,Low
+KYC-00120,Sole trader,Low,2024-12-16,0,2028-08-05,1,Not required,2023-06-30,Elevated,1,review_overdue,1,Low
+KYC-00124,Sole trader,Medium,2025-09-14,0,2027-04-02,1,Not required,2023-09-23,Elevated,1,review_overdue,1,Low
+KYC-00126,Sole trader,Low,2022-05-27,0,2026-03-04,1,Not required,2025-06-14,Standard,1,expired_id,1,Low
+KYC-00128,Company,Low,2022-01-14,0,2025-12-03,1,Not required,2023-12-14,Standard,1,expired_id,1,Low
+KYC-00129,Individual,Low,2024-12-21,0,2027-03-27,0,Not required,2026-01-07,Standard,1,address_unverified,1,Low
+KYC-00130,Individual,Low,2021-07-23,0,2026-05-23,1,Not required,2025-01-17,Standard,1,expired_id,1,Low
+KYC-00132,Individual,Medium,2022-05-22,0,2027-05-27,1,Not required,2024-01-29,Standard,1,review_overdue,1,Low
+KYC-00138,Individual,Low,2023-05-04,0,2028-05-08,1,Not required,2023-05-17,Elevated,1,review_overdue,1,Low
+KYC-00146,Sole trader,Medium,2025-11-08,0,2026-05-11,1,Not required,2025-02-10,Elevated,1,expired_id,1,Low
+KYC-00151,Individual,Low,2024-02-23,0,2026-02-02,1,Not required,2026-03-01,High,1,expired_id,1,Low
+KYC-00159,Company,Medium,2025-06-01,0,2028-07-13,1,Not required,2024-11-17,Standard,0,beneficial_owner,1,Low
+KYC-00166,Sole trader,Low,2023-04-10,0,2026-03-28,1,Not required,2023-07-29,Standard,1,expired_id,1,Low
+KYC-00169,Sole trader,Low,2023-03-28,0,2026-04-23,1,Not required,2023-10-22,Elevated,1,expired_id,1,Low
+KYC-00170,Individual,Low,2024-12-27,0,2025-11-13,1,Not required,2025-02-19,Standard,1,expired_id,1,Low
+KYC-00172,Company,Medium,2022-11-11,0,2026-05-30,1,Not required,2024-10-01,Standard,1,expired_id,1,Low
+KYC-00182,Sole trader,Low,2026-01-28,0,2026-03-03,1,Not required,2024-11-21,Standard,1,expired_id,1,Low
+KYC-00183,Individual,Low,2022-04-30,0,2025-12-07,1,Not required,2025-11-22,Standard,1,expired_id,1,Low
+KYC-00184,Sole trader,Low,2025-11-26,0,2026-02-02,1,Not required,2026-03-06,Elevated,1,expired_id,1,Low
+KYC-00190,Individual,Low,2021-09-19,0,2026-01-12,1,Not required,2025-12-11,High,1,expired_id,1,Low
+KYC-00195,Sole trader,Medium,2023-09-09,0,2027-08-03,1,Not required,2024-04-23,Standard,1,review_overdue,1,Low
+KYC-00198,Individual,Medium,2021-05-07,0,2027-04-19,1,Not required,2023-05-22,High,1,review_overdue,1,Low
+KYC-00199,Sole trader,Low,2022-08-19,0,2026-01-01,1,Not required,2024-02-26,Standard,1,expired_id,1,Low
+KYC-00201,Sole trader,Low,2025-05-01,0,2026-04-12,1,Not required,2024-09-23,Standard,1,expired_id,1,Low
+KYC-00204,Sole trader,Medium,2024-10-12,0,2025-12-08,1,Not required,2025-09-24,Standard,1,expired_id,1,Low
+KYC-00210,Company,Low,2023-11-15,0,2025-12-09,1,Not required,2025-09-17,High,1,expired_id,1,Low
+KYC-00226,Sole trader,Low,2025-05-04,0,2026-04-17,1,Not required,2026-04-13,Standard,1,expired_id,1,Low
+KYC-00228,Individual,Medium,2023-12-05,0,2026-01-27,1,Not required,2025-07-22,Standard,1,expired_id,1,Low
+KYC-00231,Sole trader,Low,2025-01-04,0,2026-03-18,1,Not required,2026-03-28,Standard,1,expired_id,1,Low
+KYC-00234,Sole trader,Medium,2026-03-14,0,2026-12-15,1,Not required,2024-04-27,Elevated,1,review_overdue,1,Low
+KYC-00236,Sole trader,Low,2024-12-08,1,2027-12-01,1,Missing,2024-03-06,Standard,1,source_of_funds,1,Low
+KYC-00244,Sole trader,Medium,2021-08-04,0,2028-05-05,1,Not required,2024-03-01,Standard,1,review_overdue,1,Low
+KYC-00246,Sole trader,Medium,2021-08-31,0,2026-11-27,0,Not required,2026-04-24,High,1,address_unverified,1,Low
+KYC-00248,Sole trader,Low,2021-12-20,0,2025-11-10,1,Not required,2025-10-18,Elevated,1,expired_id,1,Low
+KYC-00250,Individual,Medium,2025-05-03,0,2027-07-14,1,Not required,2023-03-28,High,1,review_overdue,1,Low
+KYC-00251,Individual,Medium,2023-09-03,0,2028-06-08,1,Not required,2023-06-16,Elevated,1,review_overdue,1,Low
+KYC-00255,Individual,Low,2024-09-13,0,2027-06-22,0,Not required,2025-09-16,Standard,1,address_unverified,1,Low
+KYC-00259,Individual,Medium,2022-03-05,0,2027-12-18,1,Not required,2024-01-01,Elevated,1,review_overdue,1,Low
+KYC-00273,Sole trader,Medium,2023-02-17,0,2026-10-10,1,Not required,2023-05-03,Standard,1,review_overdue,1,Low
+KYC-00274,Sole trader,Low,2023-03-10,0,2026-06-23,1,Not required,2024-12-11,High,1,expired_id,1,Low
+KYC-00277,Individual,Low,2024-06-18,0,2026-01-10,1,Not required,2025-02-03,High,1,expired_id,1,Low
+KYC-00278,Company,Low,2022-03-15,0,2027-04-01,1,Not required,2023-05-15,Standard,1,review_overdue,1,Low
+KYC-00286,Individual,Medium,2021-06-10,0,2028-01-15,1,Not required,2023-03-18,Standard,1,review_overdue,1,Low
+KYC-00287,Individual,Medium,2022-12-12,0,2027-10-19,1,Not required,2023-04-09,Standard,1,review_overdue,1,Low
+KYC-00290,Company,Low,2023-04-21,0,2027-01-25,1,Not required,2025-10-30,Standard,0,beneficial_owner,1,Low
+KYC-00291,Individual,Low,2022-03-13,1,2026-03-18,1,Complete,2024-09-21,Standard,1,expired_id,1,Low
+KYC-00293,Sole trader,Low,2024-07-27,0,2026-04-23,1,Not required,2024-09-21,Standard,1,expired_id,1,Low
+KYC-00295,Individual,Medium,2024-04-27,0,2028-01-24,0,Not required,2025-11-17,Elevated,1,address_unverified,1,Low
+KYC-00297,Individual,Medium,2025-06-13,0,2028-02-23,1,Not required,2023-04-01,High,1,review_overdue,1,Low
+KYC-00308,Individual,Low,2023-06-11,0,2026-10-03,0,Not required,2024-12-17,High,1,address_unverified,1,Low
+KYC-00309,Sole trader,Low,2025-09-11,0,2026-03-03,1,Not required,2024-01-02,High,1,expired_id,1,Low
+KYC-00314,Individual,Medium,2026-05-19,0,2027-08-14,1,Not required,2024-02-25,Standard,1,review_overdue,1,Low
+KYC-00315,Company,Medium,2021-08-13,0,2027-08-09,1,Not required,2023-07-01,High,1,review_overdue,1,Low
+KYC-00317,Sole trader,Medium,2023-10-30,0,2027-09-05,1,Not required,2024-02-28,High,1,review_overdue,1,Low
+KYC-00318,Company,Low,2024-09-02,0,2028-07-16,0,Not required,2026-03-02,High,1,address_unverified,1,Low
+KYC-00324,Sole trader,Medium,2024-01-03,0,2026-08-17,1,Not required,2023-10-17,Standard,1,review_overdue,1,Low
+KYC-00325,Sole trader,Low,2023-07-06,0,2026-02-18,1,Not required,2026-04-27,Standard,1,expired_id,1,Low
+KYC-00331,Sole trader,Medium,2024-08-07,0,2026-01-26,1,Not required,2025-08-17,Standard,1,expired_id,1,Low
+KYC-00340,Company,Low,2023-08-01,0,2026-05-23,1,Not required,2025-10-17,Standard,1,expired_id,1,Low
+KYC-00341,Individual,Low,2021-10-13,0,2027-03-03,1,Not required,2023-05-08,Standard,1,review_overdue,1,Low
+KYC-00344,Sole trader,Medium,2022-11-25,0,2026-06-07,1,Not required,2024-10-27,Standard,1,expired_id,1,Low
+KYC-00349,Company,Low,2021-10-17,0,2026-05-09,1,Not required,2025-10-26,Standard,1,expired_id,1,Low
+KYC-00350,Individual,Low,2021-11-29,0,2027-02-11,1,Not required,2023-05-21,Elevated,1,review_overdue,1,Low
+KYC-00352,Company,Medium,2022-12-16,0,2027-05-11,1,Not required,2026-02-16,High,0,beneficial_owner,1,Low
+KYC-00356,Sole trader,Low,2023-02-21,0,2027-01-07,1,Not required,2023-06-13,Standard,1,review_overdue,1,Low
+KYC-00364,Individual,Low,2025-09-01,0,2025-11-04,1,Not required,2025-12-17,Standard,1,expired_id,1,Low
+KYC-00365,Company,Medium,2026-01-04,0,2026-08-15,1,Not required,2024-03-20,High,1,review_overdue,1,Low
+KYC-00366,Individual,Low,2025-05-15,0,2025-11-26,1,Not required,2025-11-14,Standard,1,expired_id,1,Low
+KYC-00367,Individual,Low,2021-09-22,0,2027-11-10,0,Not required,2026-05-16,High,1,address_unverified,1,Low
+KYC-00370,Individual,Low,2025-07-20,0,2026-05-11,1,Not required,2026-01-07,Elevated,1,expired_id,1,Low
+KYC-00377,Company,Medium,2026-04-28,0,2027-10-14,1,Not required,2023-08-21,Standard,1,review_overdue,1,Low
+KYC-00380,Individual,Medium,2024-08-27,0,2028-05-11,1,Not required,2023-11-21,Standard,1,review_overdue,1,Low
+KYC-00382,Company,Medium,2021-11-01,0,2027-08-29,1,Not required,2023-05-24,Standard,1,review_overdue,1,Low
+KYC-00385,Company,Low,2021-05-12,0,2028-02-03,1,Not required,2025-03-19,Standard,0,beneficial_owner,1,Low
+KYC-00388,Sole trader,Medium,2024-07-27,0,2027-09-26,1,Not required,2023-10-28,Elevated,1,review_overdue,1,Low
+KYC-00394,Individual,Low,2022-08-11,0,2026-03-11,1,Not required,2025-03-08,Standard,1,expired_id,1,Low
+KYC-00395,Individual,Low,2023-11-27,0,2026-01-09,1,Not required,2025-03-22,Standard,1,expired_id,1,Low
+KYC-00398,Individual,Medium,2021-07-16,0,2028-04-08,0,Not required,2024-07-13,Standard,1,address_unverified,1,Low
+KYC-00401,Company,Low,2022-11-25,0,2026-02-06,1,Not required,2023-11-22,High,1,expired_id,1,Low
+KYC-00408,Sole trader,Low,2023-08-03,0,2026-02-13,1,Not required,2025-05-23,High,1,expired_id,1,Low
+KYC-00412,Sole trader,Low,2025-11-07,0,2026-02-03,1,Not required,2023-07-09,Standard,1,expired_id,1,Low
+KYC-00414,Company,Low,2023-12-27,0,2027-09-12,1,Not required,2025-02-20,Standard,0,beneficial_owner,1,Low
+KYC-00415,Individual,Low,2021-06-25,0,2026-01-18,1,Not required,2025-02-17,Elevated,1,expired_id,1,Low
+KYC-00419,Individual,Medium,2024-04-28,0,2027-05-13,0,Not required,2025-12-12,High,1,address_unverified,1,Low
+KYC-00422,Company,Medium,2021-05-07,0,2026-01-04,1,Not required,2025-01-23,Standard,1,expired_id,1,Low
+KYC-00426,Individual,Low,2025-12-02,0,2027-07-13,0,Not required,2025-05-29,High,1,address_unverified,1,Low
+KYC-00431,Individual,Low,2023-06-16,0,2026-05-03,1,Not required,2025-03-16,High,1,expired_id,1,Low
+KYC-00433,Individual,Low,2023-10-31,0,2026-01-06,1,Not required,2025-02-09,High,1,expired_id,1,Low
+KYC-00435,Individual,Low,2023-09-18,0,2026-09-23,1,Not required,2023-06-16,Elevated,1,review_overdue,1,Low
+KYC-00436,Individual,Medium,2025-02-13,0,2028-07-26,1,Not required,2024-01-25,Elevated,1,review_overdue,1,Low
+KYC-00440,Company,Low,2023-10-21,0,2027-11-16,1,Not required,2025-02-14,Standard,0,beneficial_owner,1,Low
+KYC-00443,Individual,Low,2025-10-15,0,2025-12-08,1,Not required,2025-09-02,Standard,1,expired_id,1,Low
+KYC-00445,Individual,Low,2021-11-02,0,2028-05-25,1,Not required,2023-03-22,Standard,1,review_overdue,1,Low
+KYC-00446,Individual,Medium,2025-01-29,0,2026-05-16,1,Not required,2024-09-04,Standard,1,expired_id,1,Low
+KYC-00449,Sole trader,Low,2024-12-06,0,2027-09-18,1,Not required,2023-04-21,Standard,1,review_overdue,1,Low
+KYC-00459,Company,Low,2023-05-20,0,2026-04-21,1,Not required,2024-03-11,Standard,1,expired_id,1,Low
+KYC-00462,Individual,Low,2024-09-17,0,2026-05-31,1,Not required,2023-12-19,High,1,expired_id,1,Low
+KYC-00465,Individual,Low,2025-08-05,0,2026-06-08,1,Not required,2025-10-10,Standard,1,expired_id,1,Low
+KYC-00466,Individual,Medium,2024-09-29,0,2027-08-30,1,Not required,2023-08-01,Elevated,1,review_overdue,1,Low
+KYC-00467,Individual,Medium,2025-05-04,0,2027-08-04,1,Not required,2023-12-31,Standard,1,review_overdue,1,Low
+KYC-00476,Individual,Low,2023-08-10,1,2026-10-30,0,Complete,2025-11-02,Elevated,1,address_unverified,1,Low
+KYC-00478,Individual,Medium,2022-04-16,0,2027-01-27,1,Not required,2023-09-18,High,1,review_overdue,1,Low
+KYC-00479,Company,Medium,2022-08-28,0,2026-07-05,1,Not required,2023-06-19,Standard,1,review_overdue,1,Low
+KYC-00480,Sole trader,Medium,2023-07-21,0,2026-02-12,1,Not required,2026-02-16,Standard,1,expired_id,1,Low
+KYC-00485,Individual,Medium,2023-02-06,0,2028-07-30,0,Not required,2025-05-26,Standard,1,address_unverified,1,Low
+KYC-00486,Company,Low,2023-06-20,0,2025-12-23,1,Not required,2024-08-17,Elevated,1,expired_id,1,Low
+KYC-00496,Individual,Low,2022-01-13,0,2026-03-03,1,Not required,2024-11-19,Standard,1,expired_id,1,Low
+KYC-00497,Individual,Low,2024-11-03,0,2026-12-18,0,Not required,2023-12-08,Standard,1,address_unverified,1,Low
+KYC-00498,Individual,Medium,2024-03-26,0,2027-08-30,1,Not required,2023-12-14,Standard,1,review_overdue,1,Low
+KYC-00499,Individual,Medium,2021-06-26,0,2026-09-22,1,Not required,2023-08-09,Elevated,1,review_overdue,1,Low
